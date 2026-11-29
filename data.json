@@ -1,11 +1,11 @@
 {
   "schema_version": 3,
   "sync": {
-    "generated_utc": "2026-11-22T05:24:22.755Z",
-    "generated_jst": "2026-11-22 JST (manual update)",
+    "generated_utc": "2026-11-29T11:36:00Z",
+    "generated_jst": "2026-11-29 JST (manual update)",
     "status": "Healthy",
-    "label": "2026-11-22 editorial decisions and research-stage reconciliation",
-    "source_checkpoint_date": "2026-11-22"
+    "label": "2026-11-29 RC01 editorial decision; other project statuses retained from 2026-11-22",
+    "source_checkpoint_date": "2026-11-29"
   },
   "projects": [
     {
@@ -17,16 +17,16 @@
       "interesting_point": "政策の調整精度が低いと、市場構造の違いを識別できる区間を逃す可能性があります。",
       "priority": "P0",
       "type": "Theory",
-      "stage": "修正再提出後、11月20日に査読段階への移行予告。査読者割当は未確認",
-      "verdict": "THEORY_FROZEN_SUBMITTED",
-      "health": "Waiting",
-      "next_gate": "投稿システムの具体的な査読状態・査読者割当を確認",
+      "stage": "11月29日、外部査読前に不採択。モデルの中核仮定と説明を再検討",
+      "verdict": "MODEL_ASSUMPTIONS_AND_EXPOSITION_REDEVELOPMENT_REQUIRED",
+      "health": "Review",
+      "next_gate": "固定価格・情報制約の制度的根拠と頑健性を再監査 → イントロ・貢献の再構成",
       "field": "Industrial Organization / Partial Identification",
-      "activity": "2d",
-      "review_needed": false,
-      "attention_reason": "Awaiting technical check",
-      "pipeline_lane": "Submitted",
-      "publication_lane": "Submitted",
+      "activity": "0d",
+      "review_needed": true,
+      "attention_reason": "Post-editorial redevelopment decision",
+      "pipeline_lane": "Manuscript",
+      "publication_lane": "Manuscript",
       "repository_url": "https://github.com/ryotamatsuki/optimal-firm-number-policy",
       "deep_dive": {
         "question": "観測可能な市場シェアと政策への企業参加反応から、未知の製品間距離を識別できるか。",
@@ -41,8 +41,8 @@
         "deadline": null,
         "round": 0
       },
-      "workflow_status": "修正再提出済み",
-      "workflow_gap": "11月17日投稿と11月19日修正再提出は同一投稿。11月20日に出版社の査読段階への移行を伝える自動通知を受信。ただし査読者の割当・正式Under Review状態は未確認。"
+      "workflow_status": "改訂時適用",
+      "workflow_gap": "11月17日投稿、11月18日technical check修正再提出後、11月29日に編集委員会の予備評価で不採択（外部査読前）。主要論点は固定共通価格の根拠、規制当局の製品位置情報に関する非観察仮定、モデルの基本設定・観察情報・経済学的直観・先行研究上の貢献・適用可能性の説明不足。数学的誤りの具体的指摘はないが、妥当性や新規性が確認されたわけではない。次の候補誌・再投稿は未確定。Model–Question Mismatch Attackによる仮定の再監査を推奨。"
     },
     {
       "id": "v2b-endogenous-product-design",
@@ -56,7 +56,7 @@
       "verdict": "THEORY_FROZEN_SUBMITTED_LIMITED_FORMAL_AUDIT",
       "health": "Review",
       "next_gate": "交渉制度への依存性と一般性の再評価",
-      "activity": "8d",
+      "activity": "15d",
       "review_needed": true,
       "attention_reason": "Post-editorial redevelopment decision",
       "pipeline_lane": "Manuscript",
@@ -92,7 +92,7 @@
       "health": "Review",
       "next_gate": "Stage 0再設定",
       "field": "Information Economics / Organizational Economics",
-      "activity": "64d",
+      "activity": "71d",
       "review_needed": true,
       "attention_reason": "Sync drift",
       "pipeline_lane": "Research Gate",
@@ -127,7 +127,7 @@
       "health": "Review",
       "next_gate": "理論の適用範囲・新規性・原稿と形式証拠の再点検",
       "field": "Public Economics / Regional Economics",
-      "activity": "0d",
+      "activity": "7d",
       "review_needed": true,
       "attention_reason": "Unmerged scholarly revision and novelty gate",
       "pipeline_lane": "Manuscript",
@@ -162,7 +162,7 @@
       "health": "On track",
       "next_gate": "投稿規定・著者承認・再提出前監査",
       "field": "Industrial Organization / Standards",
-      "activity": "14d",
+      "activity": "21d",
       "review_needed": false,
       "attention_reason": "Pre-submission compliance",
       "pipeline_lane": "Submission Ready",
@@ -198,7 +198,7 @@
       "health": "Review",
       "next_gate": "後続研究への影響を特定・均衡選択の再検証",
       "field": "Industrial Organization",
-      "activity": "2d",
+      "activity": "9d",
       "review_needed": true,
       "attention_reason": "Reviewer significance and scope repair",
       "pipeline_lane": "Manuscript",
@@ -233,7 +233,7 @@
       "health": "On track",
       "next_gate": "novelty再監査 → 原稿統合",
       "field": "Industrial Organization / Standards",
-      "activity": "32d",
+      "activity": "39d",
       "review_needed": false,
       "attention_reason": "Verification gate",
       "pipeline_lane": "Manuscript",
@@ -268,7 +268,7 @@
       "health": "On track",
       "next_gate": "認証ポータル確認 → Stage 15",
       "field": "Industrial Organization / Outsourcing",
-      "activity": "32d",
+      "activity": "39d",
       "review_needed": false,
       "attention_reason": "Verification gate",
       "pipeline_lane": "Submission Ready",
@@ -303,7 +303,7 @@
       "health": "Blocked",
       "next_gate": "AI利用条件確認 → Submission Freeze",
       "field": "Industrial Organization / Price Discrimination",
-      "activity": "32d",
+      "activity": "39d",
       "review_needed": false,
       "attention_reason": "Author compliance gate",
       "pipeline_lane": "Submission Ready",
@@ -338,7 +338,7 @@
       "health": "On track",
       "next_gate": "Stage 5最終提出前監査",
       "field": "Industrial Organization / Innovation",
-      "activity": "32d",
+      "activity": "39d",
       "review_needed": false,
       "attention_reason": "Verification gate",
       "pipeline_lane": "Manuscript",
@@ -373,7 +373,7 @@
       "health": "Review",
       "next_gate": "人手による独立検証",
       "field": "Industrial Organization",
-      "activity": "64d",
+      "activity": "71d",
       "review_needed": false,
       "attention_reason": "Verification gate",
       "pipeline_lane": "Research Gate",
@@ -408,7 +408,7 @@
       "health": "Review",
       "next_gate": "近接先行研究・新しい政策命題の再監査",
       "field": "Public Economics / Innovation",
-      "activity": "14d",
+      "activity": "21d",
       "review_needed": true,
       "attention_reason": "Sync drift",
       "pipeline_lane": "Prior-Art",
@@ -443,7 +443,7 @@
       "health": "Review",
       "next_gate": "新規メカニズム探索",
       "field": "Organizational Economics / Digital Economics",
-      "activity": "64d",
+      "activity": "71d",
       "review_needed": false,
       "attention_reason": "Research reset",
       "pipeline_lane": "Research Gate",
@@ -478,7 +478,7 @@
       "health": "Waiting",
       "next_gate": "査読結果待ち",
       "field": "Transportation Economics / Industrial Organization",
-      "activity": "63d",
+      "activity": "70d",
       "review_needed": false,
       "attention_reason": "Journal status",
       "pipeline_lane": "Submitted",
@@ -513,7 +513,7 @@
       "health": "Review",
       "next_gate": "希少な共用インフラの利用枠配分について先行理論への吸収・実例を監査（Stage 0未認定）",
       "field": "Environmental Economics / Industrial Organization",
-      "activity": "0d",
+      "activity": "7d",
       "review_needed": true,
       "attention_reason": "Post-editorial redevelopment decision",
       "pipeline_lane": "Manuscript",
@@ -548,7 +548,7 @@
       "health": "On track",
       "next_gate": "Stage 12R journal positioning → Stage 13R literature integration",
       "field": "Industrial Organization / Innovation Economics",
-      "activity": "58d",
+      "activity": "65d",
       "review_needed": false,
       "attention_reason": "Verification gate",
       "pipeline_lane": "Manuscript",
@@ -583,7 +583,7 @@
       "health": "Review",
       "next_gate": "先行定理・独自性・政策含意の再監査",
       "field": "Regional Economics / Industrial Policy",
-      "activity": "19d",
+      "activity": "26d",
       "review_needed": true,
       "attention_reason": "外部査読前の不採用判断後に新規性・政策関連性を再監査",
       "pipeline_lane": "Manuscript",
@@ -618,7 +618,7 @@
       "health": "On track",
       "next_gate": "D18境界探索",
       "field": "Mechanism Design / Random Assignment",
-      "activity": "58d",
+      "activity": "65d",
       "review_needed": false,
       "attention_reason": "Verification gate",
       "pipeline_lane": "Research Gate",
@@ -653,7 +653,7 @@
       "health": "Review",
       "next_gate": "検証可能な先行研究と独立貢献を再評価、短報の投稿先を再選定",
       "field": "Industrial Organization / Spatial Competition",
-      "activity": "1d",
+      "activity": "8d",
       "review_needed": true,
       "attention_reason": "Post-editorial redevelopment decision",
       "pipeline_lane": "Manuscript",
@@ -688,7 +688,7 @@
       "health": "Review",
       "next_gate": "新規性・原稿・形式検証・著者承認の最終確認",
       "field": "Environmental Economics / Industrial Organization",
-      "activity": "0d",
+      "activity": "7d",
       "review_needed": true,
       "attention_reason": "Journal scope and novelty reassessment",
       "pipeline_lane": "Manuscript",
@@ -723,7 +723,7 @@
       "health": "Blocked",
       "next_gate": "closest-prior-art source確認 → Stage 11再判定",
       "field": "Digital Economics / Industrial Organization",
-      "activity": "56d",
+      "activity": "63d",
       "review_needed": false,
       "attention_reason": "Source / novelty gate",
       "pipeline_lane": "Manuscript",
@@ -758,7 +758,7 @@
       "health": "On track",
       "next_gate": "投稿ルート・fee・最終package確認 → Stage 15",
       "field": "Industrial Organization / Regional Economics",
-      "activity": "50d",
+      "activity": "57d",
       "review_needed": false,
       "attention_reason": "Verification gate",
       "pipeline_lane": "Submission Ready",
@@ -793,7 +793,7 @@
       "health": "Waiting",
       "next_gate": "次の編集ステータス確認",
       "field": "Industrial Organization / Advance Booking",
-      "activity": "32d",
+      "activity": "39d",
       "review_needed": false,
       "attention_reason": "Journal status",
       "pipeline_lane": "Submitted",
@@ -829,7 +829,7 @@
       "health": "On track",
       "next_gate": "認証ポータル確認 → final freeze",
       "field": "Industrial Organization / Price Discrimination",
-      "activity": "32d",
+      "activity": "39d",
       "review_needed": false,
       "attention_reason": "Verification gate",
       "pipeline_lane": "Submission Ready",
@@ -865,7 +865,7 @@
       "health": "On track",
       "next_gate": "hostile-referee audit → journal positioning",
       "field": "Banking / Industrial Organization",
-      "activity": "32d",
+      "activity": "39d",
       "review_needed": false,
       "attention_reason": "Verification gate",
       "pipeline_lane": "Manuscript",
@@ -901,7 +901,7 @@
       "health": "On track",
       "next_gate": "認証ポータル確認 → final freeze",
       "field": "Information Economics / Industrial Organization",
-      "activity": "32d",
+      "activity": "39d",
       "review_needed": false,
       "attention_reason": "Verification gate",
       "pipeline_lane": "Submission Ready",
@@ -937,7 +937,7 @@
       "health": "Review",
       "next_gate": "source freeze → independent re-derivation",
       "field": "Industrial Organization / Tying",
-      "activity": "45d",
+      "activity": "52d",
       "review_needed": false,
       "attention_reason": "Research reset",
       "pipeline_lane": "Research Gate",
@@ -973,7 +973,7 @@
       "health": "On track",
       "next_gate": "theory freeze → independent production path",
       "field": "Industrial Organization / Spatial Competition",
-      "activity": "45d",
+      "activity": "52d",
       "review_needed": false,
       "attention_reason": "Verification gate",
       "pipeline_lane": "Research Gate",
@@ -1002,10 +1002,10 @@
     "p0": 17,
     "blocked": 2,
     "submission_ready": 6,
-    "submitted": 3,
-    "review_needed": 12,
+    "submitted": 2,
+    "review_needed": 10,
     "workflow_retrofit": 8,
-    "workflow_revision_only": 7,
+    "workflow_revision_only": 8,
     "workflow_next_stage": 11,
     "workflow_current": 2
   },
@@ -1024,7 +1024,7 @@
     },
     {
       "label": "Manuscript",
-      "count": 12
+      "count": 13
     },
     {
       "label": "Submission Ready",
@@ -1032,62 +1032,67 @@
     },
     {
       "label": "Submitted",
-      "count": 3
+      "count": 2
     }
   ],
   "recent": [
     {
       "when": "0d",
+      "project": "Policy Resolution & Product Differentiation (RC01)",
+      "event": "11月29日、外部査読前の編集判断で不採択。価格設定と情報制約の根拠、モデル全体像・経済学的直観・貢献の提示を再検討。再投稿は未実施。"
+    },
+    {
+      "when": "7d",
       "project": "Green Subsidies & Public Infrastructure",
       "event": "11月22日、外部査読前に不採択。現行モデル継続はNO-GO、希少な共用インフラ利用枠配分はHOLD（独立Stage 0未進行）。"
     },
     {
-      "when": "1d",
+      "when": "8d",
       "project": "Economides (1989) Correction Note",
       "event": "11月21日、不採択。編集部アドバイザーの評価はあったが詳細な正式査読報告はない。短報の独立貢献と先行文献をStage 6から再検証。新投稿先未確定。"
     },
     {
-      "when": "2d",
+      "when": "9d",
       "project": "Policy Resolution & Product Differentiation (RC01)",
       "event": "11月20日、出版社から査読段階への移行を伝える自動通知。11月19日の修正再提出は同一投稿で、査読者の割当は未確認。"
     },
     {
-      "when": "2d",
+      "when": "9d",
       "project": "Shy (2002) Correction",
       "event": "11月20日、他誌への移管候補の再案内。移管手続や新規投稿は未実施。従前の不採択判断は変わらない。"
     },
     {
-      "when": "3d",
+      "when": "10d",
       "project": "Green Subsidies & Public Infrastructure",
       "event": "11月19日に正式投稿していたが、11月22日の不採択により技術確認段階は履歴となった。"
     },
     {
-      "when": "3d",
+      "when": "10d",
       "project": "Economides (1989) Correction Note",
       "event": "11月19日に正式投稿していたが、11月21日に不採択。長編版と別投稿。"
     },
     {
-      "when": "5d",
+      "when": "12d",
       "project": "Economides 長編版（過去の投稿）",
       "event": "11月17日、外部査読後に不採択。論文形式と貢献の提示方法を再検討する。"
     },
     {
-      "when": "13d",
+      "when": "20d",
       "project": "V2b Product Design & Compatibility",
       "event": "11月9日、初期編集審査で不採択。交渉制度への依存性と一般性を再評価する。"
     },
     {
-      "when": "16d",
+      "when": "23d",
       "project": "Shy (2002) Correction",
       "event": "11月6日、査読コメントを伴う不採択。訂正の妥当性は概ね認められた一方、既存研究への影響と論文としての意義が課題となった。"
     },
     {
-      "when": "18d",
+      "when": "25d",
       "project": "Public Climate Protection & Private Production Redundancy",
       "event": "11月4日、投稿先との分野不一致で外部査読前に不採択。別誌向けの改訂草稿は未提出で、独立審査と最終確認が残る。"
     },
     {
-      "when": "14d",
+      "when": "21d",
       "project": "Private Innovation Intermediation / Public Access",
       "event": "理論命題の適用条件を修正した新しい改訂草稿がDraft PR #73にある。内部評価は条件付きで改善、正式な投稿前ゲートは未完了。"
     }

@@ -1007,7 +1007,7 @@
     "workflow_retrofit": 8,
     "workflow_revision_only": 8,
     "workflow_next_stage": 11,
-    "workflow_current": 2
+    "workflow_current": 1
   },
   "pipeline": [
     {

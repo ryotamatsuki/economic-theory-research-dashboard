@@ -1,11 +1,11 @@
 {
   "schema_version": 3,
   "sync": {
-    "generated_utc": "2026-11-29T11:36:00Z",
-    "generated_jst": "2026-11-29 JST (manual update)",
+    "generated_utc": "2026-12-24T02:55:00Z",
+    "generated_jst": "2026-12-24 JST (manual update)",
     "status": "Healthy",
-    "label": "2026-11-29 RC01 editorial decision; other project statuses retained from 2026-11-22",
-    "source_checkpoint_date": "2026-11-29"
+    "label": "2026-12-24 transit journal-status update; other project statuses retained",
+    "source_checkpoint_date": "2026-12-24"
   },
   "projects": [
     {
@@ -473,16 +473,16 @@
       "mechanism": "店舗が価格を下げる → その方向の需要が増える → バスや車両などの供給が厚くなる → 待ち時間やアクセスが改善する → 店舗選択と次の価格設定が変わる、という循環を解きます。",
       "priority": "P1",
       "type": "Theory",
-      "stage": "査読中",
+      "stage": "12月18日、外部査読後に不採択・研究課題再検討",
       "verdict": "THEORY_FROZEN",
-      "health": "Waiting",
-      "next_gate": "査読結果待ち",
+      "health": "Review",
+      "next_gate": "研究課題とモデル設定の再評価",
       "field": "Transportation Economics / Industrial Organization",
-      "activity": "70d",
-      "review_needed": false,
-      "attention_reason": "Journal status",
-      "pipeline_lane": "Submitted",
-      "publication_lane": "Submitted",
+      "activity": "6d",
+      "review_needed": true,
+      "attention_reason": "Post-editorial redevelopment decision",
+      "pipeline_lane": "Manuscript",
+      "publication_lane": "Manuscript",
       "repository_url": "https://github.com/ryotamatsuki/directional-friction-spatial-competition",
       "deep_dive": {
         "question": "店舗の値下げが交通サービスの配分まで変えるとき、価格競争は通常の空間競争とどう違うのかを分析します。",
@@ -498,7 +498,7 @@
         "round": 0
       },
       "workflow_status": "改訂時適用",
-      "workflow_gap": "査読中の提出物は固定。editor/refereeから改訂要求が来た場合のみv2.2–v2.7差分を適用。"
+      "workflow_gap": "外部査読後に不採択。研究課題とモデル設定の再検討が必要。再投稿は未実施。"
     },
     {
       "id": "strategic-local-green-policy",
@@ -1002,8 +1002,8 @@
     "p0": 17,
     "blocked": 2,
     "submission_ready": 6,
-    "submitted": 2,
-    "review_needed": 10,
+    "submitted": 1,
+    "review_needed": 11,
     "workflow_retrofit": 8,
     "workflow_revision_only": 8,
     "workflow_next_stage": 11,
@@ -1024,7 +1024,7 @@
     },
     {
       "label": "Manuscript",
-      "count": 13
+      "count": 14
     },
     {
       "label": "Submission Ready",
@@ -1032,10 +1032,15 @@
     },
     {
       "label": "Submitted",
-      "count": 2
+      "count": 1
     }
   ],
   "recent": [
+    {
+      "when": "6d",
+      "project": "Retail Demand & Transit Supply",
+      "event": "12月18日、外部査読後に不採択。研究課題とモデル設定を再評価する。再投稿は未実施。"
+    },
     {
       "when": "0d",
       "project": "Policy Resolution & Product Differentiation (RC01)",
@@ -1090,11 +1095,6 @@
       "when": "25d",
       "project": "Public Climate Protection & Private Production Redundancy",
       "event": "11月4日、投稿先との分野不一致で外部査読前に不採択。別誌向けの改訂草稿は未提出で、独立審査と最終確認が残る。"
-    },
-    {
-      "when": "21d",
-      "project": "Private Innovation Intermediation / Public Access",
-      "event": "理論命題の適用条件を修正した新しい改訂草稿がDraft PR #73にある。内部評価は条件付きで改善、正式な投稿前ゲートは未完了。"
     }
   ]
 }
